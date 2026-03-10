@@ -1,0 +1,2 @@
+ pyinstaller -F -w --name "reorder_material_id" reorder_material_id.py
+
